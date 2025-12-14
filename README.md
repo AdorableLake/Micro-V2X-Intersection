@@ -39,7 +39,7 @@
 
 <div align="center">
   <!-- 请在生成GIF后替换此处的文件名 -->
-  <img src="micro_v2x_demo.gif" width="100%" alt="Micro-V2X Simulation Demo">
+  <img src="micro_v2x_demo2.gif" width="100%" alt="Micro-V2X Simulation Demo">
 </div>
 
 ---

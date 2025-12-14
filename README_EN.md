@@ -39,7 +39,7 @@ The system allows real-time configuration of traffic density and simulation dura
 
 <div align="center">
   <!-- Replace with your GIF filename after generation -->
-  <img src="micro_v2x_demo.gif" width="100%" alt="Micro-V2X Simulation Demo">
+  <img src="micro_v2x_demo2.gif" width="100%" alt="Micro-V2X Simulation Demo">
 </div>
 
 ---
