@@ -63,7 +63,7 @@ streamlit run app.py
 
 ## 👨‍💻 Author
 
-- **Zhiyuan (Lake) Xia**
+- **Lake (AdorableLake)**
 - 🎓 Dual-Master Candidate in Environmental Engineering @ **Georgia Tech & Tianjin University**
 - 🎓 B.Eng in Industrial Design @ **Zhejiang Sci-Tech University**
 - 🔬 **Research Interests**:
@@ -76,4 +76,4 @@ streamlit run app.py
 ---
 
 ## 📄 License
-MIT License © 2025 Zhiyuan Xia
+MIT License © 2025 AdorableLake

@@ -76,6 +76,6 @@ streamlit run app.py
 ---
 
 ## 📄 版权说明
-MIT License © 2025 Zhiyuan Xia
+MIT License © 2025 AdorableLake
 
 
